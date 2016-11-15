@@ -1,1 +1,1 @@
-/helpme <rawCommand> - helpme.cmd
+`/helpme <rawCommand> - helpme.cmd`
